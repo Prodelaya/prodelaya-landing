@@ -105,12 +105,13 @@ test("genera landing y CV desde contenido compartido, sin marcadores pendientes"
     );
     assert.equal(editorial.method.length, 6);
     assert.deepEqual(editorial.primaryProjects, [
+      "odoo-ai-assistant",
       "mugi",
       "crm",
-      "signature",
       "auto-reddit",
     ]);
     assert.deepEqual(editorial.secondaryProjects, [
+      "signature",
       "documents",
       "employee-operations",
       "private-data",
@@ -182,6 +183,9 @@ test("el PDF de una página conserva enlaces URI reales y contenido ajustado", (
     assert.match(info, /Pages:\s+1/);
     assert.match(info, /Page size:\s+595 x 842 pts \(A4\)/);
     assert.match(text, /Desarrollador de software/);
+    assert.match(text, /Asistentes de IA para Odoo 17/);
+    assert.match(text, /julio–octubre de 2026/);
+    assert.doesNotMatch(text, /julio 2026–actualidad/);
         assert.match(text, /Automatización, herramientas internas e IA aplicada/);
         assert.match(text, /Español nativo/);
         assert.match(text, /autoevaluación/i);
@@ -198,6 +202,7 @@ test("el PDF de una página conserva enlaces URI reales y contenido ajustado", (
       "https://prodelaya.dev",
       "https://github.com/Prodelaya",
       "https://linkedin.com/in/pablo-laya-bol%C3%ADvar",
+      "https://github.com/asistentes-mugiwara",
     ]) {
       assert.match(
         source,
@@ -209,7 +214,7 @@ test("el PDF de una página conserva enlaces URI reales y contenido ajustado", (
     const linkRects = [
       ...source.matchAll(/\/Rect \[([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)\]/g),
     ];
-    assert.equal(linkRects.length, 4);
+    assert.equal(linkRects.length, 5);
     for (const match of linkRects) {
       const [left, bottom, right, top] = match.slice(1).map(Number);
       assert.ok(

@@ -15,11 +15,12 @@
     {
       "organization": "Halltic Tech S.L.",
       "role": "Desarrollador de software",
-      "dates": "julio 2026–actualidad",
+      "dates": "julio–octubre de 2026",
       "details": [
-        "Integraciones multifuente hacia CRM con adaptadores independientes, normalización, deduplicación y auditoría de ejecuciones.",
-        "Herramientas internas en Odoo para documentos, permisos y estados.",
-        "Circuito de documentos de RR. HH. con AutoFirma, DNIe o certificado y PAdES."
+        "Asistentes de IA para Odoo 17: chat interno y web para clientes, APIs LLM, MCP interno, memoria y ejecución asíncrona con OCA queue_job.",
+        "Herramientas de negocio con permisos y contratos validados; carrito conversacional con confirmación humana e idempotencia. Pruebas en entornos de demostración.",
+        "Integraciones CRM multifuente y módulos Odoo de documentos, firma con AutoFirma/DNIe y automatización de procesos.",
+        "Referencia profesional: carta de recomendación de Halltic Tech S.L. disponible a petición."
       ]
     },
     {
@@ -52,7 +53,7 @@
     },
     {
       "label": "Automatización e IA",
-      "value": "pipelines, bots de Telegram, flujos con LLM, agentes (proyectos propios)"
+      "value": "Automatización, APIs LLM, agentes, MCP, memoria conversacional, Telegram"
     },
     {
       "label": "Entorno y despliegue",
@@ -85,6 +86,20 @@
     }
   ],
   "projects": [
+    {
+      "id": "odoo-ai-assistant",
+      "title": "Asistentes de IA para Odoo",
+      "privacy": "professional",
+      "category": "Trabajo profesional · Halltic Tech S.L.",
+      "tech": "Python · Odoo 17 · APIs LLM · MCP · OCA queue_job · PostgreSQL",
+      "links": [],
+      "landing": [
+        "Desarrollé un chat con IA integrado en Odoo 17 para uso interno y otro para clientes en la web. El asistente interno combina orquestación de modelos por API, herramientas MCP, memoria conversacional y ejecución asíncrona mediante OCA queue_job.",
+        "La IA puede consultar el catálogo y ayudar a gestionar un carrito conversacional. Las herramientas de negocio validan sus entradas y respetan permisos; las acciones de carrito incorporan confirmación humana, operaciones atómicas e idempotencia.",
+        "Integré DeepSeek y modelos locales, y comprobé el flujo con pruebas automatizadas, HTTP y navegador en entornos de demostración. Caso descrito sin código, datos ni capturas de la empresa."
+      ],
+      "cvsummary": "Asistentes internos y web para Odoo 17 con APIs LLM, MCP, memoria, procesamiento asíncrono y herramientas de negocio controladas."
+    },
     {
       "id": "mugi",
       "title": "Mugiwara — plataforma operativa multiagente",

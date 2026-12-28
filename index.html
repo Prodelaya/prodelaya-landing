@@ -21,7 +21,7 @@
   <meta name="twitter:image" content="https://prodelaya.dev/assets/social-card-1200x630.png">
   <meta name="twitter:image:alt" content="Pablo Laya · Desarrollador de software · Madrid, España">
   <title>Pablo Laya · Desarrollador de software — Python, Automatización, herramientas internas e IA aplicada</title>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://prodelaya.dev/#person","name":"Pablo Laya","url":"https://prodelaya.dev","jobTitle":"Desarrollador de software · Automatización, herramientas internas e IA aplicada","sameAs":["https://github.com/Prodelaya","https://linkedin.com/in/pablo-laya-bol%C3%ADvar"],"knowsAbout":["Python, FastAPI, REST APIs, integraciones","SQL, PostgreSQL, MySQL, SQLite","pipelines, bots de Telegram, flujos con LLM, agentes (proyectos propios)","Linux, Docker, Git","Odoo, JavaScript, TypeScript, Power BI, Excel"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://prodelaya.dev/#person","name":"Pablo Laya","url":"https://prodelaya.dev","jobTitle":"Desarrollador de software · Automatización, herramientas internas e IA aplicada","sameAs":["https://github.com/Prodelaya","https://linkedin.com/in/pablo-laya-bol%C3%ADvar"],"knowsAbout":["Python, FastAPI, REST APIs, integraciones","SQL, PostgreSQL, MySQL, SQLite","Automatización, APIs LLM, agentes, MCP, memoria conversacional, Telegram","Linux, Docker, Git","Odoo, JavaScript, TypeScript, Power BI, Excel"]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://prodelaya.dev/","name":"Pablo Laya · Desarrollador de software — Python, Automatización, herramientas internas e IA aplicada","description":"Pablo Laya, Desarrollador de software en Madrid, España. Python, Automatización, herramientas internas e IA aplicada.","mainEntity":{"@id":"https://prodelaya.dev/#person"}}</script>
   <link rel="icon" href="assets/favicon-16.png?v=1" sizes="16x16" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,7 +49,7 @@
       <div class="container hero-copy">
         <p class="eyebrow">Python · Automatización · Herramientas internas · IA aplicada</p>
         <h1 id="hero-title">Construyo software para mejorar <span class="hero-title-accent">cómo trabajan los equipos.</span></h1>
-        <p class="lede">Soy Pablo Laya, desarrollador de software en Madrid, España. Combino experiencia en operaciones y datos con desarrollo de software para conectar herramientas, automatizar procesos y reducir trabajo manual. En Halltic desarrollo integraciones y herramientas internas; fuera del trabajo diseño y opero Mugiwara.</p>
+        <p class="lede">Soy Pablo Laya, desarrollador de software en Madrid, España. Combino experiencia en operaciones y datos con desarrollo de software para conectar herramientas, automatizar procesos y reducir trabajo manual. En Halltic desarrollé asistentes de IA para Odoo, integraciones y herramientas internas. En paralelo, diseño y opero Mugiwara.</p>
         <div class="hero-actions" aria-label="Acciones principales">
           <a class="button button-primary" href="cv.html">Ver CV</a>
           <a class="button button-secondary" href="assets/cv-pablo-laya.pdf" download aria-label="Descargar CV en PDF">Descargar CV <span class="file-type">PDF</span></a>
@@ -95,7 +95,15 @@
     <section class="section cases-section" id="casos" aria-labelledby="cases-title">
       <div class="container">
         <div class="section-heading"><p class="eyebrow">Proyectos</p><h2 id="cases-title">Casos profesionales y proyectos propios.</h2><p>En los casos profesionales describo el trabajo sin publicar código ni información interna.</p></div>
-        <div class="case-grid"><article id="case-mugi" class="case-card featured">
+        <div class="case-grid"><article id="case-odoo-ai-assistant" class="case-card professional">
+          <div class="case-meta"><span>Trabajo profesional · Halltic Tech S.L.</span><span>Python · Odoo 17 · APIs LLM · MCP · OCA queue_job · PostgreSQL</span></div>
+          <h3>Asistentes de IA para Odoo</h3>
+
+          <p>Desarrollé un chat con IA integrado en Odoo 17 para uso interno y otro para clientes en la web. El asistente interno combina orquestación de modelos por API, herramientas MCP, memoria conversacional y ejecución asíncrona mediante OCA queue_job.</p><p>La IA puede consultar el catálogo y ayudar a gestionar un carrito conversacional. Las herramientas de negocio validan sus entradas y respetan permisos; las acciones de carrito incorporan confirmación humana, operaciones atómicas e idempotencia.</p><p>Integré DeepSeek y modelos locales, y comprobé el flujo con pruebas automatizadas, HTTP y navegador en entornos de demostración. Caso descrito sin código, datos ni capturas de la empresa.</p>
+
+
+        </article>
+<article id="case-mugi" class="case-card featured">
           <div class="case-meta"><span>Proyecto personal</span></div>
           <h3>Mugiwara — plataforma operativa multiagente</h3>
           <div class="case-tech-groups"><p><strong>Aplicación:</strong> Next.js · FastAPI.</p><p><strong>Operación:</strong> Linux · Docker · PostgreSQL · Redis · systemd · Tailscale.</p></div>
@@ -117,14 +125,6 @@
         </figure>
 
         </article>
-<article id="case-signature" class="case-card professional">
-          <div class="case-meta"><span>Trabajo profesional</span><span>Odoo · JavaScript · AutoFirma · DNIe · certificado · PAdES</span></div>
-          <h3>Firma de documentos con DNIe</h3>
-
-          <p>Implementé un circuito local para que RR. HH. prepare documentos y las personas los firmen con AutoFirma, DNIe o certificado. El backend y los controladores coordinan el flujo sin sacar la clave privada del dispositivo de firma.</p><p>Incluye permisos, estados, validación criptográfica local y firma PAdES.</p>
-
-
-        </article>
 <article id="case-auto-reddit" class="case-card">
           <div class="case-meta"><span>Proyecto académico y personal aplicado a un flujo real</span><span>Python · Pydantic · SQLite · Docker · LLM · Telegram</span></div>
           <h3>auto-reddit</h3>
@@ -133,7 +133,15 @@
 
           <div class="case-links"><a href="https://github.com/Prodelaya/auto-reddit" target="_blank" rel="noopener noreferrer">Repositorio <span aria-hidden="true">↗</span></a></div>
         </article></div>
-        <div class="secondary-cases"><h3>Otros proyectos</h3><div class="case-grid secondary-grid"><article id="case-documents" class="case-card professional">
+        <div class="secondary-cases"><h3>Otros proyectos</h3><div class="case-grid secondary-grid"><article id="case-signature" class="case-card professional">
+          <div class="case-meta"><span>Trabajo profesional</span><span>Odoo · JavaScript · AutoFirma · DNIe · certificado · PAdES</span></div>
+          <h3>Firma de documentos con DNIe</h3>
+
+          <p>Implementé un circuito local para que RR. HH. prepare documentos y las personas los firmen con AutoFirma, DNIe o certificado. El backend y los controladores coordinan el flujo sin sacar la clave privada del dispositivo de firma.</p><p>Incluye permisos, estados, validación criptográfica local y firma PAdES.</p>
+
+
+        </article>
+<article id="case-documents" class="case-card professional">
           <div class="case-meta"><span>Trabajo profesional</span><span>Odoo · permisos · documentos</span></div>
           <h3>Gestión documental por proyecto</h3>
 
@@ -182,7 +190,7 @@
     <section class="section trajectory-section" id="trayectoria" aria-labelledby="trajectory-title">
       <div class="container">
         <div class="section-heading"><p class="eyebrow">Trayectoria</p><h2 id="trajectory-title">Experiencia y formación.</h2></div>
-        <div class="timeline-grid"><section aria-labelledby="work-title"><h3 id="work-title">Trabajo</h3><ol reversed><li><p class="timeline-date">julio 2026–actualidad</p><h4>Halltic Tech S.L.</h4><p>Desarrollador de software.</p></li><li><p class="timeline-date">febrero–mayo 2026</p><h4>Halltic Tech S.L.</h4><p>Prácticas de desarrollo de software.</p></li><li><p class="timeline-date">junio 2019–octubre 2025</p><h4>Sports Stats Solutions S.L.</h4><p>Administrativo · automatización de procesos.</p></li></ol></section><section aria-labelledby="education-title"><h3 id="education-title">Formación</h3><ol reversed><li><p class="timeline-date">2026 · finalizado</p><h4>Máster en Desarrollo con IA · Big School</h4></li><li><p class="timeline-date">2024–2026 · finalizado</p><h4>FP Superior en Desarrollo de Aplicaciones Web (DAW) · Jobie FP</h4></li><li><p class="timeline-date">en curso</p><h4>FP Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · Jobie FP</h4></li></ol></section></div>
+        <div class="timeline-grid"><section aria-labelledby="work-title"><h3 id="work-title">Trabajo</h3><ol reversed><li><p class="timeline-date">julio–octubre de 2026</p><h4>Halltic Tech S.L.</h4><p>Desarrollador de software.</p></li><li><p class="timeline-date">febrero–mayo 2026</p><h4>Halltic Tech S.L.</h4><p>Prácticas de desarrollo de software.</p></li><li><p class="timeline-date">junio 2019–octubre 2025</p><h4>Sports Stats Solutions S.L.</h4><p>Administrativo · automatización de procesos.</p></li></ol></section><section aria-labelledby="education-title"><h3 id="education-title">Formación</h3><ol reversed><li><p class="timeline-date">2026 · finalizado</p><h4>Máster en Desarrollo con IA · Big School</h4></li><li><p class="timeline-date">2024–2026 · finalizado</p><h4>FP Superior en Desarrollo de Aplicaciones Web (DAW) · Jobie FP</h4></li><li><p class="timeline-date">en curso</p><h4>FP Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · Jobie FP</h4></li></ol></section></div>
       </div>
     </section>
 
