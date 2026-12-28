@@ -260,6 +260,7 @@ def build_cv_html(cv_data: dict, portfolio: dict) -> str:
         contact_link(profile["website"].removeprefix("https://"), profile["website"]),
         contact_link(profile["github"].removeprefix("https://"), profile["github"]),
         contact_link("LinkedIn", profile["linkedin"]),
+        contact_link("GitHub Mugiwara", profile["mugiwaraGithub"]),
     ])
     metadata = seo_metadata(profile, "/cv")
     return f'''<!doctype html>
@@ -372,6 +373,7 @@ def build_pdf(cv_data: dict, portfolio: dict) -> bytes:
     linked_line(profile["website"].removeprefix("https://"), profile["website"])
     linked_line(profile["github"].removeprefix("https://"), profile["github"])
     linked_line(unquote(profile["linkedin"]).removeprefix("https://"), profile["linkedin"])
+    linked_line(profile["mugiwaraGithub"].removeprefix("https://"), profile["mugiwaraGithub"])
 
     section("Perfil")
     paragraph(profile["summary"], 10, 102, 11.5)

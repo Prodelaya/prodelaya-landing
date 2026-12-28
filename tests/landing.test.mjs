@@ -98,6 +98,7 @@ test("agrupa casos canónicos, evidencia y anclas estables", () => {
   assert.deepEqual(
     factual.projects.map(({ id }) => id),
     [
+      "odoo-ai-assistant",
       "mugi",
       "crm",
       "signature",
@@ -110,12 +111,13 @@ test("agrupa casos canónicos, evidencia y anclas estables", () => {
     ],
   );
   assert.deepEqual(editorial.primaryProjects, [
+    "odoo-ai-assistant",
     "mugi",
     "crm",
-    "signature",
     "auto-reddit",
   ]);
   assert.deepEqual(editorial.secondaryProjects, [
+    "signature",
     "documents",
     "employee-operations",
     "private-data",
@@ -242,13 +244,34 @@ test("publica el copy editorial acotado de los casos refinados", () => {
   );
 });
 
+test("presenta el asistente Odoo como experiencia profesional, sin exponer material privado", () => {
+  const data = JSON.parse(publicFile("data/cv.json"));
+  const editorial = JSON.parse(publicFile("data/portfolio.json"));
+  const project = data.projects.find(({ id }) => id === "odoo-ai-assistant");
+  assert.equal(editorial.primaryProjects[0], project.id);
+  assert.equal(project.privacy, "professional");
+  assert.deepEqual(project.links, []);
+  assert.equal(project.visual, undefined);
+  const card = caseHtml(project.id);
+  assert.match(card, /Halltic Tech S\.L\./);
+  assert.match(card, /MCP/);
+  assert.match(card, /confirmación humana/);
+  assert.match(card, /entornos de demostración/);
+  assert.doesNotMatch(card, /<a\b|<img\b|<code\b|https?:\/\//);
+  const experience = data.experience[0];
+  assert.equal(experience.dates, "julio–octubre de 2026");
+  assert.match(experience.details[0], /Asistentes de IA para Odoo 17/);
+  assert.match(publicFile("cv.html"), /Asistentes de IA para Odoo 17/);
+  assert.doesNotMatch(html, /julio 2026–actualidad|En Halltic desarrollo/);
+});
+
 test("limita los enlaces de los casos profesionales", () => {
   const professionalCards = [
     ...html.matchAll(
       /<article id="case-[^"]+" class="case-card professional">([\s\S]*?)<\/article>/g,
     ),
   ].map((match) => match[1]);
-  assert.equal(professionalCards.length, 4);
+  assert.equal(professionalCards.length, 5);
   for (const card of professionalCards)
     assert.doesNotMatch(card, /<a\b|github\.com|<code\b/i);
   for (const href of hrefs.filter((href) => href.startsWith("https://"))) {
